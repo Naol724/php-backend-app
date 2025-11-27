@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>PHP Backend App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <h2>User Registration</h2>
+
+    <div class="form">
+        <input type="text" id="name" placeholder="Enter name">
+        <input type="email" id="email" placeholder="Enter email">
+        <button onclick="addUser()">Add User</button>
+    </div>
+
+    <h2>All Users</h2>
+
+    <table>
+        <thead>
+            <tr>
+                <th>Name</th>
+                <th>Email</th>
+                <th>Actions</th>
+            </tr>
+        </thead>
+        <tbody id="usersTable"></tbody>
+    </table>
+
+    <script src="app.js"></script>
+</body>
+
+</html>
